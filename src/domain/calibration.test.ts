@@ -306,7 +306,7 @@ describe('calibrate', () => {
     expect(again.nextMatchup).toEqual(state.nextMatchup);
   });
 
-  it('de partida quince coches pueden liderar y ningún par está decidido', () => {
+  it('de partida catorce coches pueden liderar y ningún par está decidido', () => {
     const state = calibrate(profiles, [], DEFAULT_WEIGHTS);
     // Eran 171 pares con diecinueve elegibles; el alta de `toyota-rav4-hev`
     // (2026-09-14) los sube a los 190 de veinte, y la de
@@ -320,7 +320,11 @@ describe('calibrate', () => {
     // Y quince desde el alta de `volkswagen-touran` (2026-09-13): con el peso
     // de `carga` alto lidera por maletero —743 L, el mayor del catálogo—,
     // aunque con los pesos por defecto quede en mitad de tabla.
-    expect(state.possibleLeaderIds).toHaveLength(15);
+    // Y catorce desde que `kia-sportage-hev` pasa al restyling (2026-11-28):
+    // sale el Mazda CX-5, porque el Sportage nuevo le gana con cualquier
+    // combinación de pesos.
+    expect(state.possibleLeaderIds).toHaveLength(14);
+    expect(state.possibleLeaderIds).not.toContain('mazda-cx-5');
     expect(state.possibleLeaderIds).toContain('kia-ev3');
     expect(state.possibleLeaderIds).toContain('toyota-corolla-cross');
     expect(state.possibleLeaderIds).toContain('volkswagen-touran');

@@ -158,9 +158,9 @@ export function topGapLines(gap: ScoreGap): AxisGapLine[] {
  *
  * No es `topGapLines`, y la diferencia importa: aquella devuelve la línea de
  * mayor valor **absoluto**, que puede ser un eje donde `a` pierde. Sobre el
- * catálogo publicado le pasa al líder, cuya línea mayor frente al segundo es
- * `prestaciones` **en contra**. Un resumen que enseñe solo esa línea diría lo
- * contrario de lo que pasa.
+ * catálogo publicado le pasó al líder hasta el 2026-11-28: su línea mayor
+ * frente al segundo era `prestaciones` **en contra**. Un resumen que enseñe
+ * solo esa línea diría lo contrario de lo que pasa.
  *
  * La ventaja se mide en `value` —peso × Δnota— y no en Δnota a secas: un eje
  * de peso 0 no aporta nada al puesto, y así no puede salir elegido nunca.
