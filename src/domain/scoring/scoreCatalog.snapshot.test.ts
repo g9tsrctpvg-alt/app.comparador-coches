@@ -69,6 +69,15 @@ import { scoreCatalog } from './score';
  * el consumo baja de 17,8 a 16,9 kWh/100 km y la autonomía sube de 505 a
  * 530 km; su total sube +0,48. Es un dato de catálogo, no una spec: ningún
  * otro registro se mueve.
+ *
+ * Vuelto a actualizar solo para `kia-sportage-hev` (2026-11-28): la ficha
+ * pasa al restyling europeo (versión 2027 en el catálogo de Kia España), en
+ * el acabado **Tech** 4x2 que eligió el usuario, con los datos de km77
+ * (tarifa de 11/2025). El precio pasa de 36.000 € sin versión a 45.320 € de
+ * PVP, el consumo de 6,2 l/100 km estimado a 5,7 WLTP y el peso de 1.620 a
+ * 1.665 kg; la estética exterior sube de 2 a 4 sobre las fotos nuevas. Su
+ * total sube +7,29. Es un dato de catálogo, no una spec: ningún otro
+ * registro se mueve.
  */
 const EXPECTED_TOTALS: Record<string, number> = {
   'kia-ev3': 244.6052835753353,
@@ -78,7 +87,7 @@ const EXPECTED_TOTALS: Record<string, number> = {
   'toyota-rav4-hev': 241.06987973077568,
   'bmw-x1-xdrive25e': 253.50344205729954,
   'alfa-romeo-tonale': 200.62957732328553,
-  'kia-sportage-hev': 247.37033755425358,
+  'kia-sportage-hev': 254.66071059028195,
   'honda-civic-e-hev': 242.1915202753718,
   'lexus-nx-350h': 241.35514255807772,
   'mazda-cx-5': 224.89364066045192,

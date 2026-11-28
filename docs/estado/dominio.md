@@ -211,8 +211,9 @@ por sí solo podría ser, dos veces, el mismo lado de la historia.
 primero de los dos coches— y devuelve la línea de mayor valor
 **estrictamente positivo**, o nada cuando no hay ninguna. No es
 `topGapLines` restringida: la línea mayor en valor absoluto puede ser un eje
-en el que ese coche **pierde**, y sobre el catálogo publicado le pasa
-justamente al líder frente al segundo (`prestaciones`, en contra). Que la
+en el que ese coche **pierde** —le pasó al líder del catálogo publicado
+frente al segundo (`prestaciones`, en contra) hasta que el Sportage HEV subió
+al segundo puesto el 2026-11-28—. Que la
 ventaja se mida en `value` —peso × Δnota— y no en Δnota a secas es lo que
 impide que salga elegido un eje de peso 0, que no aporta nada al puesto. El
 desempate es `AXIS_ORDER`, gratis: las líneas se construyen en ese orden y

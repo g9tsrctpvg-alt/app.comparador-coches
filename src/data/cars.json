@@ -1878,14 +1878,31 @@
           }
         ]
       },
+      "faceliftYear": {
+        "value": 2025,
+        "sources": [
+          {
+            "label": "de.motor1.com, «Kia Sportage (2025): Das kostet das Europa-Facelift» (noviembre 2026): «Anfang Juni 2025 feierte der neue Sportage auch in Europa seine Premiere» — presentación del restyling europeo de carrocería corta, el que se vende en España (km77: «Su comercialización comenzó en noviembre de 2025»), https://de.motor1.com/news/761652/kia-sportage-2025-europa-version/",
+            "value": 2025,
+            "estimated": false,
+            "current": true
+          }
+        ]
+      },
       "code": "NQ5"
     },
-    "notes": [],
+    "notes": [
+      "Versión Tech 1.6 HEV 4x2 239 CV del restyling europeo (modelo 2026 en km77, catálogo MY27 de Kia España), elegida por el usuario el 2026-11-28 al actualizar la ficha a la versión 2027. El usuario pidió primero el Black Edition, que el catálogo MY27 de Kia España lista entre los acabados HEV, pero km77 no lo tarifica y no hay ficha fechada con sus cifras, así que se puntúa el Tech, que era la alternativa que el usuario indicó.",
+      "El precio es el PVP de catálogo sin descuentos: km77 publica 39.881 € con un descuento oficial de 5.439 € declarado aparte, así que el PVP es 45.320 €. Hasta el 2026-11-28 la ficha declaraba 36.000 € como «Especificación del proyecto» sin versión ni tarifa.",
+      "Las medidas de habitabilidad (espacio de piernas y anchura de hombros traseros) y los anclajes ISOFIX vienen de mediciones e informes de 2022, anteriores al restyling. El restyling europeo conserva la carrocería (4.540 mm de largo y 2.680 mm de batalla, catálogo MY27 de Kia España), así que se mantienen.",
+      "Las fotos de frontal, lateral y trasera son los dibujos de cotas oficiales de kia.com, del acabado GT-Line y no del Tech que puntúa la ficha: el GT-Line lleva su propio paragolpes y llanta de 19\", y el Tech lleva llanta de 18\". En Commons y en las salas de prensa accesibles solo hay vistas en 3/4 del restyling europeo. El usuario decidió el 2026-11-28 usar estas fotos y declarar la discrepancia. Las dos notas de estética se emitieron ese día sobre estas fotos.",
+      "Sin foto de maletero: no se ha encontrado una vista del restyling con el portón abierto y los asientos sin abatir."
+    ],
     "lengthMm": {
       "value": 4540,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025)",
           "value": 4540,
           "estimated": false,
           "current": true
@@ -1897,7 +1914,7 @@
       "value": 1865,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025)",
           "value": 1865,
           "estimated": false,
           "current": true
@@ -1906,11 +1923,11 @@
       "unit": "mm"
     },
     "heightMm": {
-      "value": 1645,
+      "value": 1650,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
-          "value": 1645,
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025)",
+          "value": 1650,
           "estimated": false,
           "current": true
         }
@@ -1922,7 +1939,7 @@
       "unit": "mm",
       "sources": [
         {
-          "label": "motor.es, ficha de medidas (agosto 2026)",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025)",
           "value": 2680,
           "estimated": false,
           "current": true
@@ -1946,7 +1963,7 @@
       "unit": "m",
       "sources": [
         {
-          "label": "km77, ficha Sportage Drive 1.6 HEV 4x2 239 CV (agosto 2026): «Diámetro de giro entre bordillos» 10,92 m, https://www.km77.com/coches/kia/sportage/2026/estandar/hev/sportage-drive-16-hev-4x2-239-cv/datos",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025): «Diámetro de giro entre bordillos» 10,92 m, https://www.km77.com/coches/kia/sportage/2026/estandar/hev/sportage-tech-16-hev-4x2-239-cv/datos",
           "value": 10.92,
           "estimated": false,
           "current": true
@@ -1969,7 +1986,7 @@
       "value": 170,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025): «Altura libre» 170 mm",
           "value": 170,
           "estimated": false,
           "current": true
@@ -1981,7 +1998,7 @@
       "value": 587,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025): «Volumen mínimo con dos filas de asientos disponibles» 587 litros; coincide con el VDA de 2ª fila del catálogo MY27 de Kia España",
           "value": 587,
           "estimated": false,
           "current": true
@@ -2007,7 +2024,7 @@
       "value": 239,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025)",
           "value": 239,
           "estimated": false,
           "current": true
@@ -2016,11 +2033,11 @@
       "unit": "CV"
     },
     "weightKg": {
-      "value": 1620,
+      "value": 1665,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
-          "value": 1620,
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025): «Peso» 1.665 kg; el catálogo MY27 de Kia España da 1.590-1.720 kg en orden de marcha para el HEV 4x2",
+          "value": 1665,
           "estimated": false,
           "current": true
         }
@@ -2031,7 +2048,7 @@
       "value": 7.9,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025)",
           "value": 7.9,
           "estimated": false,
           "current": true
@@ -2040,12 +2057,12 @@
       "unit": "s"
     },
     "consumption": {
-      "value": 6.2,
+      "value": 5.7,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
-          "value": 6.2,
-          "estimated": true,
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025): consumo WLTP combinado 5,7 l/100 km con llanta de 18\"; https://www.km77.com/coches/kia/sportage/2026/estandar/hev/sportage-tech-16-hev-4x2-239-cv/datos",
+          "value": 5.7,
+          "estimated": false,
           "current": true
         }
       ],
@@ -2055,7 +2072,7 @@
       "value": 1.49,
       "sources": [
         {
-          "label": "km77, ficha Sportage Drive 1.6 HEV 4x2 239 CV (agosto 2026): «Capacidad» 1,49 kWh, https://www.km77.com/coches/kia/sportage/2026/estandar/hev/sportage-drive-16-hev-4x2-239-cv/datos",
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025): «Capacidad» 1,49 kWh, https://www.km77.com/coches/kia/sportage/2026/estandar/hev/sportage-tech-16-hev-4x2-239-cv/datos",
           "value": 1.49,
           "estimated": false,
           "current": true
@@ -2076,11 +2093,11 @@
       "unit": "€/año"
     },
     "priceEur": {
-      "value": 36000,
+      "value": 45320,
       "sources": [
         {
-          "label": "Especificación del proyecto (julio 2026)",
-          "value": 36000,
+          "label": "km77, ficha Sportage Tech 1.6 HEV 4x2 239 CV (noviembre 2026, tarifa de 11/2025): 39.881 € con un «Descuento oficial» de 5.439 € declarado aparte; PVP sin descuento 45.320 €, https://www.km77.com/coches/kia/sportage/2026/estandar/hev/sportage-tech-16-hev-4x2-239-cv/datos",
+          "value": 45320,
           "estimated": false,
           "current": true
         }
@@ -2122,7 +2139,7 @@
       ]
     },
     "aestheticsExterior": {
-      "value": 2,
+      "value": 4,
       "label": "Valoración del usuario sobre fotos de catálogo"
     },
     "aestheticsInterior": {
@@ -2131,24 +2148,24 @@
     },
     "photos": {
       "front": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_%281%29.jpg/1280px-Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_%281%29.jpg",
-        "credit": "Wikimedia Commons — Damian B Oh (CC BY-SA 4.0)",
-        "shows": "Kia Sportage Hybrid (NQ5), gris mate (Shadow Matte Gray)"
+        "url": "https://www.kia.com/content/dam/kwcms/kme/global/en/assets/vehicles/sportage/my26/specifications/kia-sportage-hev-gtl-my26-dimension-sketch-specifications_front.png",
+        "credit": "Kia — kia.com/es (web comercial oficial, página de especificaciones del Sportage, dibujo de cotas)",
+        "shows": "Kia Sportage HEV GT-Line (restyling europeo, MY26), gris claro con techo negro, render de estudio en vista frontal estricta con las cotas de anchura y altura impresas encima. ATENCIÓN: la unidad es del acabado GT-Line, no del Tech que puntúa la ficha: el paragolpes delantero del GT-Line es distinto del de los demás acabados"
       },
       "side": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_%289%29.jpg/1280px-Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_%289%29.jpg",
-        "credit": "Wikimedia Commons — Damian B Oh (CC BY-SA 4.0)",
-        "shows": "Kia Sportage Hybrid (NQ5), gris mate (Shadow Matte Gray)"
+        "url": "https://www.kia.com/content/dam/kwcms/kme/global/en/assets/vehicles/sportage/my26/specifications/kia-sportage-hev-gtl-my26-dimension-sketch-specifications_side.png",
+        "credit": "Kia — kia.com/es (web comercial oficial, página de especificaciones del Sportage, dibujo de cotas)",
+        "shows": "Kia Sportage HEV GT-Line (restyling europeo, MY26), gris claro con techo negro, render de estudio en vista lateral estricta con las cotas de largo, batalla y voladizos impresas encima. ATENCIÓN: la unidad es del acabado GT-Line, no del Tech que puntúa la ficha: la llanta que se ve es la de 19\" del GT-Line, no la de 18\" del Tech"
       },
       "rear": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_%2816%29.jpg/1280px-Kia_Sportage_Hybrid_NQ5_HEV_Shadow_Matte_Gray_%2816%29.jpg",
-        "credit": "Wikimedia Commons — Damian B Oh (CC BY-SA 4.0)",
-        "shows": "Kia Sportage Hybrid (NQ5), gris mate (Shadow Matte Gray)"
+        "url": "https://www.kia.com/content/dam/kwcms/kme/global/en/assets/vehicles/sportage/my26/specifications/kia-sportage-hev-gtl-my26-dimension-sketch-specifications_rear.png",
+        "credit": "Kia — kia.com/es (web comercial oficial, página de especificaciones del Sportage, dibujo de cotas)",
+        "shows": "Kia Sportage HEV GT-Line (restyling europeo, MY26), gris claro con techo negro, render de estudio en vista trasera estricta con el portón cerrado y la cota de vía impresa encima. ATENCIÓN: la unidad es del acabado GT-Line, no del Tech que puntúa la ficha"
       },
       "interior": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Kia_Sportage_NQ5_PE_1.6T_EX_HEV_interior.jpg/1280px-Kia_Sportage_NQ5_PE_1.6T_EX_HEV_interior.jpg",
-        "credit": "Wikimedia Commons — Ethan Llamas (CC BY-SA 4.0)",
-        "shows": "Kia Sportage HEV (NQ5 restyling) acabado EX, salpicadero con pantalla curva — foto de salón, con reflejos"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2025_Kia_Sportage_%28NQ5%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2797.jpg/1280px-2025_Kia_Sportage_%28NQ5%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2797.jpg",
+        "credit": "Wikimedia Commons — Alexander Migl (CC BY-SA 4.0)",
+        "shows": "Kia Sportage restyling europeo (NQ5, 2025) en el salón autoMOBIL Tübingen 2025: salpicadero, volante bicolor y consola. El acabado y la motorización de la unidad no están identificados; el salpicadero es común a toda la gama restyling"
       }
     }
   },

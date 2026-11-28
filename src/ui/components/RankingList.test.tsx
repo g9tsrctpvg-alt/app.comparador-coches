@@ -391,28 +391,35 @@ describe('RankingList', () => {
     }
 
     it('marks each podium card with the axis where it gains most on the next car, and nothing below the podium', () => {
-      // Medido sobre el catálogo real con los pesos por defecto: el líder
-      // saca su mayor ventaja al 2.º en `carga` (+1,5 pp), el 2.º al 3.º en
-      // `estetica` (+4,5 pp) y el 3.º al 4.º en `coste` (+2,1 pp).
+      // Medido sobre el catálogo real con los pesos por defecto (revisado el
+      // 2026-11-28, al pasar `kia-sportage-hev` al restyling y subir al 2.º
+      // puesto): el líder saca su mayor ventaja al 2.º en `coste` (+2,1 pp),
+      // el 2.º al 3.º en `fiabilidad` (+1,0 pp) y el 3.º al 4.º en
+      // `prestaciones` (+2,2 pp).
       expect(advantageAxes(renderRealCatalog())).toEqual([
-        AXIS_THEME_CLASS.carga,
-        AXIS_THEME_CLASS.estetica,
         AXIS_THEME_CLASS.coste,
+        AXIS_THEME_CLASS.fiabilidad,
+        AXIS_THEME_CLASS.prestaciones,
       ]);
     });
 
-    it('never picks the biggest line when that line is a loss', () => {
-      // La mayor línea en valor absoluto del par líder-2.º es
-      // `prestaciones`, y va en contra del líder: es justo la que
-      // `topGapLines` habría devuelto.
-      expect(advantageAxes(renderRealCatalog())).not.toContain(
-        AXIS_THEME_CLASS.prestaciones,
+    it('never picks a line that goes against the car', () => {
+      // Hasta el 2026-11-28 la mayor línea en valor absoluto del par
+      // líder-2.º iba en contra del líder; desde que el Sportage HEV es el
+      // 2.º, ningún par del podio está en ese caso, y ese escenario lo cubre
+      // `topAdvantageLine` en `scoreGap.test.ts` con datos sintéticos. Aquí
+      // queda la comprobación sobre el catálogo real: frente al 2.º, el líder
+      // pierde sobre todo en `fiabilidad` —la segunda línea en valor
+      // absoluto, la que `topGapLines` enseña como contrapeso—, y su marca no
+      // puede ser esa.
+      expect(advantageAxes(renderRealCatalog())[0]).not.toBe(
+        AXIS_THEME_CLASS.fiabilidad,
       );
     });
 
     it('names the rival, the axis and the gap in pp for a screen reader', () => {
       expect(renderRealCatalog()).toContain(
-        'Donde más ventaja saca frente a Tucson PHEV: Capacidad de carga, +1,5 pp',
+        'Donde más ventaja saca frente a Sportage HEV: Coste total, +2,1 pp',
       );
     });
 
